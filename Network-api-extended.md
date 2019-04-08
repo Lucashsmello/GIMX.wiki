@@ -1,11 +1,11 @@
 Everything should be in network byte order.
 
-## Request exit 
+## Request exit (E_NETWORK_PACKET_EXIT)
 `0x02` (a single byte)
 
 _No response_
 
-## Set current configuration settings
+## Set current configuration settings (E_NETWORK_PACKET_SETCONFIG)
 
 | byte | value                           |
 |------|---------------------------------|
@@ -32,7 +32,7 @@ def SetConfigurationParameters(sensibility=-1,dzx=32767,dzy=32767):
 	sock.close()
 ```
 
-## Request current configuration settings
+## Request current configuration settings (E_NETWORK_PACKET_GETCONFIG)
 `0x04`
 ### Response:
 
@@ -75,7 +75,7 @@ def GetConfigurationParameters():
 	return None
 ```
 
-## Save current settings/calibration
+## Save current settings/calibration (E_NETWORK_PACKET_SAVECALIBRATION)
 `0x05`
 
 _No response_
