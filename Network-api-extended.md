@@ -14,6 +14,10 @@ _No response_
 | 5-6  | dead zone X (signed int_16bits) |
 | 7-8  | dead zone Y (signed int_16bits) |
 
+Some special values are used to signal for **no** modification for a specific setting:
+* Negative values for sensibility
+* 32767 (INT16_MAX) for dead zone
+
 _No response_
 
 ### Example code (python)
